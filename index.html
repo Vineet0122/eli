@@ -1,0 +1,953 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Eli ❤️ | By Ashirwad</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #f5a5ba;
+    --gold: #e7c18b;
+    --cream: #fff1e8;
+    --dark: #170c13;
+    --muted: #c6aeb7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--dark);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+}
+
+#petals {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+    overflow: hidden;
+}
+
+.petal {
+    position: absolute;
+    top: -40px;
+    animation: falling linear forwards;
+    opacity: .75;
+}
+
+@keyframes falling {
+    to {
+        transform: translate(100px, 110vh) rotate(600deg);
+        opacity: 0;
+    }
+}
+
+/* NAVBAR */
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink);
+    font-size: 36px;
+}
+
+.nav-text {
+    color: #f6dce4;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 9%;
+    position: relative;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(20,7,15,.94),
+        rgba(30,8,19,.65),
+        rgba(20,7,15,.25)
+    ),
+    url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    letter-spacing: 5px;
+    color: var(--gold);
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(85px, 14vw, 155px);
+    color: #ffc0d0;
+    line-height: 1.1;
+    text-shadow: 0 0 35px #e8799b55;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 38px);
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #e1c7d0;
+    line-height: 2;
+    max-width: 480px;
+    font-size: 14px;
+    margin: 20px 0 30px;
+}
+
+.primary-btn {
+    padding: 15px 30px;
+    border: 1px solid var(--gold);
+    background: linear-gradient(135deg, #b44d6e, #e98aa8);
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: .4s;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.primary-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px #eb82a555;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 35px;
+    left: 9%;
+    color: #e7bdca;
+    letter-spacing: 4px;
+    font-size: 10px;
+}
+
+/* COMMON */
+
+section {
+    padding: 110px 9%;
+}
+
+.section-tag {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 7vw, 75px);
+    color: var(--pink);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.section-desc {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    max-width: 550px;
+    margin: 0 auto 45px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* LETTER */
+
+.letter-section {
+    background: #201019;
+}
+
+.letter-wrap {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.letter-image {
+    height: 480px;
+    border-radius: 180px 180px 15px 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px #0005;
+}
+
+.letter-image img {
+    height: 100%;
+    transition: .7s;
+}
+
+.letter-image:hover img {
+    transform: scale(1.07);
+}
+
+.letter-content h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+.letter-content p {
+    color: #d8c0c9;
+    font-size: 14px;
+    line-height: 2.1;
+    margin-bottom: 16px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+/* PROMISES */
+
+.promise-section {
+    background: linear-gradient(180deg, #170c13, #29111f);
+}
+
+.promise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.promise-card {
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #321725, #21101b);
+    border: 1px solid #e9a5b522;
+    border-radius: 15px;
+    transition: .4s;
+    text-align: left;
+}
+
+.promise-card:hover {
+    transform: translateY(-10px);
+    border-color: #e7a2b5;
+    box-shadow: 0 15px 40px #0004;
+}
+
+.promise-icon {
+    font-size: 32px;
+    margin-bottom: 22px;
+}
+
+.promise-card h3 {
+    color: #f4bdca;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.promise-card p {
+    color: #cbb1bd;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: #1c1019;
+}
+
+.gallery {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 17px;
+}
+
+.gallery-item {
+    height: 360px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.gallery-item:nth-child(2) {
+    height: 420px;
+    margin-top: -30px;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: .7s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 60%, #160912aa);
+}
+
+/* SURPRISE */
+
+.surprise-section {
+    background:
+    linear-gradient(#190b15dd, #190b15ee),
+    url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.envelope {
+    max-width: 620px;
+    margin: auto;
+    padding: 55px 30px;
+    border: 1px solid #e9b2c566;
+    background: #ffffff0b;
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+}
+
+.envelope-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+#surpriseMessage {
+    display: none;
+    color: #ffd3df;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 2;
+    margin-top: 30px;
+    animation: appear .8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FINAL */
+
+.final-section {
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #572239, #170c13 70%);
+}
+
+.final-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 9vw, 95px);
+    color: #ffb1c7;
+    margin-bottom: 20px;
+}
+
+.final-section p {
+    color: #e5c5d1;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+#finalMessage {
+    display: none;
+    color: var(--gold);
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    margin-top: 35px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 15px;
+    background: #10080e;
+    text-align: center;
+    color: #c6aab6;
+    font-size: 12px;
+    line-height: 2.3;
+}
+
+footer span {
+    color: var(--pink);
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .9s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+    .letter-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .letter-image {
+        height: 380px;
+        max-width: 400px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .promise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-item,
+    .gallery-item:nth-child(2) {
+        height: 270px;
+        margin-top: 0;
+    }
+
+    .hero {
+        background-position: 60% center;
+    }
+}
+
+@media(max-width: 500px) {
+    section {
+        padding: 80px 7%;
+    }
+
+    .promise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item,
+    .gallery-item:nth-child(2) {
+        height: 350px;
+    }
+
+    .nav-text {
+        font-size: 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">Ashirwad ❤️</div>
+    <div class="nav-text">A LITTLE WORLD FOR ELI</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            A SPECIAL PLACE • A SPECIAL PERSON
+        </div>
+
+        <h1>Eli</h1>
+
+        <h2>Some people make life beautiful.</h2>
+
+        <p>
+            And sometimes, someone comes into your life
+            who makes you want to become a better person.
+            This little website is just a small way
+            to tell you how special you are.
+        </p>
+
+        <button class="primary-btn" onclick="scrollToSection('letter')">
+            Discover Your Surprise ♡
+        </button>
+
+    </div>
+
+    <div class="scroll">SCROLL TO EXPLORE ↓</div>
+
+</header>
+
+<!-- LOVE LETTER -->
+
+<section class="letter-section reveal" id="letter">
+
+    <div class="center">
+
+        <div class="section-tag">
+            A FEW WORDS FROM MY HEART
+        </div>
+
+        <h2 class="section-title">Dear Eli...</h2>
+
+    </div>
+
+    <div class="letter-wrap">
+
+        <div class="letter-image">
+            <img
+            src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85"
+            alt="Romantic couple holding hands"
+            loading="lazy">
+        </div>
+
+        <div class="letter-content">
+
+            <h3>My Special Person,</h3>
+
+            <p>
+                I don't have a perfect story to promise you,
+                but I have a heart that genuinely wants
+                to make beautiful memories with you.
+            </p>
+
+            <p>
+                I want to be the person you can talk to
+                without hesitation, laugh with without
+                a reason, and trust without fear.
+            </p>
+
+            <p>
+                I won't promise that every day will be perfect.
+                But I promise to communicate, understand,
+                respect and keep choosing kindness,
+                even on difficult days.
+            </p>
+
+            <p>
+                You deserve happiness, respect and genuine care.
+                And I would love to be someone who adds
+                a little more of all three to your life.
+            </p>
+
+            <div class="signature">
+                With Love, Ashirwad ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROMISES -->
+
+<section class="promise-section reveal">
+
+    <div class="center">
+
+        <div class="section-tag">NOT JUST WORDS</div>
+
+        <h2 class="section-title">
+            My Promises To You
+        </h2>
+
+        <p class="section-desc">
+            Seven little promises that I want to prove
+            through my everyday actions.
+        </p>
+
+    </div>
+
+    <div class="promise-grid">
+
+        <div class="promise-card">
+            <div class="promise-icon">❤️</div>
+            <h3>Your Happiness</h3>
+            <p>
+                I will make genuine efforts to bring a smile
+                to your face, without taking your happiness for granted.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">🤝</div>
+            <h3>Respect Always</h3>
+            <p>
+                I will respect your decisions, boundaries,
+                opinions and the person you are.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">🌷</div>
+            <h3>Little Surprises</h3>
+            <p>
+                I will try to make ordinary days special
+                with little thoughtful gestures.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">🌙</div>
+            <h3>In Difficult Times</h3>
+            <p>
+                I will listen patiently, communicate honestly
+                and work through problems together.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">✨</div>
+            <h3>Your Dreams</h3>
+            <p>
+                I will encourage your ambitions and celebrate
+                every step you take towards your dreams.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">💌</div>
+            <h3>Honesty & Loyalty</h3>
+            <p>
+                I will value trust, stay honest and let
+                my actions speak louder than words.
+            </p>
+        </div>
+
+        <div class="promise-card">
+            <div class="promise-icon">🫶</div>
+            <h3>Be Yourself</h3>
+            <p>
+                You will never have to pretend to be someone else
+                around me. Your individuality matters.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery-section reveal">
+
+    <div class="center">
+
+        <div class="section-tag">
+            BEAUTIFUL LITTLE MOMENTS
+        </div>
+
+        <h2 class="section-title">
+            A World Of Memories
+        </h2>
+
+        <p class="section-desc">
+            Some memories are waiting to be created.
+            Maybe the best ones are still ahead of us.
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img
+            src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=85"
+            alt="Beautiful flowers"
+            loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img
+            src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=85"
+            alt="Pink roses"
+            loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=85"
+            alt="Beautiful sunset"
+            loading="lazy">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECRET MESSAGE -->
+
+<section class="surprise-section reveal">
+
+    <div class="center">
+
+        <div class="section-tag">
+            A SECRET MESSAGE
+        </div>
+
+        <h2 class="section-title">
+            Just For You
+        </h2>
+
+        <p class="section-desc">
+            There is one more thing I want you to read.
+        </p>
+
+    </div>
+
+    <div class="envelope center">
+
+        <div class="envelope-icon">💌</div>
+
+        <h3 style="font-family:'Playfair Display'; margin-bottom:15px;">
+            A Little Secret
+        </h3>
+
+        <p style="color:#d9bdca; font-size:13px; margin-bottom:25px;">
+            This message is specially written for Eli.
+        </p>
+
+        <button class="primary-btn" onclick="openLetter()">
+            Open My Heart ❤️
+        </button>
+
+        <div id="surpriseMessage">
+
+            Eli, you don't need to be perfect.
+            You don't need to change yourself to make anyone happy.
+
+            <br><br>
+
+            Just keep being the wonderful person you are.
+            And if you give me the chance, I would love
+            to make you smile, support your dreams
+            and create memories together.
+
+            <br><br>
+
+            You are special. Never forget that. ❤️
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL QUESTION -->
+
+<section class="final-section reveal">
+
+    <div class="section-tag">
+        ONE LAST THING
+    </div>
+
+    <h2>Dear Eli, Shall We?</h2>
+
+    <p>
+        Shall we create some beautiful memories together?
+        <br>
+        No pressure, no rush. Just honesty and a little happiness.
+    </p>
+
+    <button class="primary-btn" onclick="finalSurprise()">
+        Let's Create Memories ❤️
+    </button>
+
+    <div id="finalMessage">
+        Here's to beautiful beginnings... 💗
+        <br>
+        Always with affection, Ashirwad.
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    Made with <span>❤️</span> and lots of feelings.
+
+    <br>
+
+    A little corner of the internet,
+    made especially for Eli.
+
+    <br>
+
+    © 2026 | From Ashirwad
+
+</footer>
+
+<script>
+
+// SMOOTH SCROLL
+
+function scrollToSection(id) {
+
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+// FLOATING PETALS
+
+const petals = ["🌸", "💗", "🌹", "♡"];
+
+function createPetal() {
+
+    const petal = document.createElement("span");
+
+    petal.className = "petal";
+
+    petal.innerText =
+        petals[Math.floor(Math.random() * petals.length)];
+
+    petal.style.left = Math.random() * 100 + "vw";
+
+    petal.style.fontSize =
+        (12 + Math.random() * 18) + "px";
+
+    petal.style.animationDuration =
+        (6 + Math.random() * 6) + "s";
+
+    document.getElementById("petals").appendChild(petal);
+
+    setTimeout(() => petal.remove(), 12000);
+
+}
+
+setInterval(createPetal, 650);
+
+// SECRET LETTER
+
+function openLetter() {
+
+    const message =
+        document.getElementById("surpriseMessage");
+
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    for (let i = 0; i < 12; i++) {
+
+        setTimeout(createPetal, i * 100);
+
+    }
+
+}
+
+// FINAL MESSAGE
+
+function finalSurprise() {
+
+    document.getElementById("finalMessage").style.display = "block";
+
+}
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    observer.observe(element);
+
+});
+
+</script>
+
+</body>
+</html>
